@@ -29,4 +29,4 @@ python rocket_simulator.py
 
 - How to simulate motion using physics equations
 - How small time steps affect accuracy
-- How to visualize data using graphs in Python
+- How to visualize data using graphs in Python# rocket-simulator
